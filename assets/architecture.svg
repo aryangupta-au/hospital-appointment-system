@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">System architecture</title>
+  <desc id="desc">Layered architecture: REST controllers, framework-free services, repository interfaces, in-memory and PostgreSQL storage</desc>
+  <rect width="1200" height="640" fill="#f4f8fa"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="60" y="58" font-size="32" font-weight="800" fill="#0b3b5e">Architecture</text>
+    <text x="60" y="88" font-size="17" fill="#5b7280">Spring Boot at the edges, plain Java 17 in the core — so booking rules test without a framework.</text>
+
+    <rect x="60" y="122" width="300" height="110" rx="14" fill="#ffffff" stroke="#c9dde5"/>
+    <text x="86" y="156" font-size="19" font-weight="700" fill="#0b3b5e">Client</text>
+    <text x="86" y="184" font-size="15" fill="#415c6a">Web / mobile / API consumer</text>
+    <text x="86" y="208" font-size="15" fill="#415c6a">JSON over HTTP</text>
+
+    <rect x="450" y="122" width="300" height="110" rx="14" fill="#0e6e8c"/>
+    <text x="476" y="156" font-size="19" font-weight="700" fill="#ffffff">Controller layer</text>
+    <text x="476" y="184" font-size="15" fill="#d9f0f3">Spring REST · DTOs</text>
+    <text x="476" y="208" font-size="15" fill="#d9f0f3">400 / 404 / 409 mapping</text>
+
+    <rect x="840" y="122" width="300" height="110" rx="14" fill="#ffffff" stroke="#c9dde5"/>
+    <text x="866" y="156" font-size="19" font-weight="700" fill="#0b3b5e">Docker</text>
+    <text x="866" y="184" font-size="15" fill="#415c6a">App container :8080</text>
+    <text x="866" y="208" font-size="15" fill="#415c6a">PostgreSQL 16 · healthcheck</text>
+
+    <path d="M360 177h78" stroke="#0e6e8c" stroke-width="3" marker-end="url(#arrow)"/>
+    <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6z" fill="#0e6e8c"/></marker></defs>
+
+    <rect x="260" y="292" width="680" height="128" rx="14" fill="#ffffff" stroke="#12a3a8" stroke-width="2"/>
+    <text x="292" y="330" font-size="20" font-weight="700" fill="#0b3b5e">Service layer — framework-free core</text>
+    <text x="292" y="360" font-size="16" fill="#415c6a">AppointmentService · DoctorService · PatientService · WaitingListService</text>
+    <text x="292" y="388" font-size="16" fill="#415c6a">Overlap checks · validation · reschedule · cancellation → waiting-list offer · slots</text>
+    <path d="M600 232v48" stroke="#0e6e8c" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="60" y="480" width="500" height="110" rx="14" fill="#ffffff" stroke="#c9dde5"/>
+    <text x="86" y="514" font-size="19" font-weight="700" fill="#0b3b5e">In-memory repositories</text>
+    <text x="86" y="542" font-size="15" fill="#415c6a">Local runs and plain-Java tests</text>
+    <text x="86" y="566" font-size="15" fill="#415c6a">ConcurrentHashMap · AtomicLong IDs</text>
+
+    <rect x="640" y="480" width="500" height="110" rx="14" fill="#0b3b5e"/>
+    <text x="666" y="514" font-size="19" font-weight="700" fill="#ffffff">PostgreSQL schema</text>
+    <text x="666" y="542" font-size="15" fill="#d9f0f3">FKs · indexes · CHECK constraints</text>
+    <text x="666" y="566" font-size="15" fill="#d9f0f3">Exclusion constraint: no overlapping bookings</text>
+    <path d="M460 420v48M740 420v48" stroke="#0e6e8c" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="600" y="458" font-size="15" text-anchor="middle" fill="#5b7280">Repository interfaces</text>
+  </g>
+</svg>

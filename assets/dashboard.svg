@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Reception dashboard mockup</title>
+  <desc id="desc">Original mockup of a hospital reception dashboard with fictional sample data</desc>
+  <rect width="1200" height="750" fill="#eef4f6"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="0" y="0" width="240" height="750" fill="#0b3b5e"/>
+    <rect x="28" y="28" width="40" height="40" rx="10" fill="#ffffff"/>
+    <path d="M43 36h10v10h10v10H53v10H43V56H33V46h10z" fill="#0e6e8c"/>
+    <text x="82" y="46" font-size="18" font-weight="800" fill="#ffffff">Hospital</text>
+    <text x="82" y="68" font-size="13" fill="#bfe8ec">Appointments</text>
+    <g font-size="16" fill="#d9f0f3">
+      <rect x="20" y="110" width="200" height="42" rx="9" fill="#0e6e8c"/>
+      <text x="40" y="137" fill="#ffffff" font-weight="700">Dashboard</text>
+      <text x="40" y="190">Appointments</text>
+      <text x="40" y="232">Doctors</text>
+      <text x="40" y="274">Patients</text>
+      <text x="40" y="316">Waiting list</text>
+      <text x="40" y="358">Departments</text>
+    </g>
+    <text x="28" y="706" font-size="13" fill="#8fb6c4">Mockup · fictional data</text>
+
+    <text x="284" y="62" font-size="30" font-weight="800" fill="#0b3b5e">Good morning, Reception</text>
+    <text x="284" y="92" font-size="16" fill="#5b7280">Friday 15 January 2027 · Australia/Melbourne · sample data only</text>
+    <rect x="972" y="34" width="184" height="46" rx="10" fill="#0e6e8c"/>
+    <text x="1064" y="63" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">+ Book appointment</text>
+
+    <g>
+      <rect x="284" y="122" width="200" height="104" rx="14" fill="#ffffff"/>
+      <text x="308" y="156" font-size="14" fill="#5b7280">TODAY</text>
+      <text x="308" y="198" font-size="36" font-weight="800" fill="#0b3b5e">24</text>
+      <text x="372" y="198" font-size="14" fill="#5b7280">appointments</text>
+      <rect x="504" y="122" width="200" height="104" rx="14" fill="#ffffff"/>
+      <text x="528" y="156" font-size="14" fill="#5b7280">AVAILABLE SLOTS</text>
+      <text x="528" y="198" font-size="36" font-weight="800" fill="#2e9e5b">11</text>
+      <text x="576" y="198" font-size="14" fill="#5b7280">today</text>
+      <rect x="724" y="122" width="200" height="104" rx="14" fill="#ffffff"/>
+      <text x="748" y="156" font-size="14" fill="#5b7280">WAITING LIST</text>
+      <text x="748" y="198" font-size="36" font-weight="800" fill="#e08a00">6</text>
+      <text x="784" y="198" font-size="14" fill="#5b7280">patients</text>
+      <rect x="944" y="122" width="212" height="104" rx="14" fill="#ffffff"/>
+      <text x="968" y="156" font-size="14" fill="#5b7280">CANCELLED</text>
+      <text x="968" y="198" font-size="36" font-weight="800" fill="#c0392b">2</text>
+      <text x="1004" y="198" font-size="14" fill="#5b7280">offered onward</text>
+    </g>
+
+    <rect x="284" y="254" width="872" height="300" rx="14" fill="#ffffff"/>
+    <text x="312" y="294" font-size="19" font-weight="700" fill="#0b3b5e">Upcoming appointments</text>
+    <g font-size="15" fill="#415c6a">
+      <text x="312" y="332" font-weight="700">Time</text><text x="420" y="332" font-weight="700">Patient (fictional)</text>
+      <text x="660" y="332" font-weight="700">Doctor (fictional)</text><text x="900" y="332" font-weight="700">Department</text>
+      <text x="1060" y="332" font-weight="700">Status</text>
+    </g>
+    <line x1="312" y1="346" x2="1128" y2="346" stroke="#e1edf1"/>
+    <g font-size="15" fill="#173c4d">
+      <text x="312" y="382">09:00</text><text x="420" y="382">Ava Example</text><text x="660" y="382">Dr Maya Chen</text><text x="900" y="382">Cardiology</text>
+      <rect x="1052" y="362" width="82" height="28" rx="14" fill="#e3f2f4"/><text x="1093" y="381" text-anchor="middle" fill="#0e6e8c" font-size="13" font-weight="700">Booked</text>
+      <text x="312" y="432">09:30</text><text x="420" y="432">Noah Sample</text><text x="660" y="432">Dr Liam Walker</text><text x="900" y="432">Paediatrics</text>
+      <rect x="1052" y="412" width="82" height="28" rx="14" fill="#eaf7ee"/><text x="1093" y="431" text-anchor="middle" fill="#2e9e5b" font-size="13" font-weight="700">Booked</text>
+      <text x="312" y="482">10:00</text><text x="420" y="482">— open slot —</text><text x="660" y="482">Dr Sofia Rossi</text><text x="900" y="482">Orthopaedics</text>
+      <rect x="1052" y="462" width="82" height="28" rx="14" fill="#fff3e0"/><text x="1093" y="481" text-anchor="middle" fill="#b96f00" font-size="13" font-weight="700">Open</text>
+    </g>
+
+    <rect x="284" y="582" width="872" height="128" rx="14" fill="#0b3b5e"/>
+    <text x="312" y="622" font-size="18" font-weight="700" fill="#ffffff">Conflict-safe by design</text>
+    <text x="312" y="652" font-size="15" fill="#d9f0f3">Overlapping bookings are rejected in the service layer (HTTP 409) and blocked again</text>
+    <text x="312" y="678" font-size="15" fill="#d9f0f3">by a PostgreSQL exclusion constraint, so two receptionists cannot double-book a doctor.</text>
+  </g>
+</svg>
